@@ -1,13 +1,16 @@
-"""The Couch Offers Better Terms — one line for make.fun bounty u-pad1221-the-funniest-lazy-one-liner-f1153ad7.
+"""The Couch Offers Better Terms — a lazy one-liner for make.fun.
 
-Standard library only. Fully deterministic: the same bytes on every run.
-Likably lazy voice with a negotiation twist in tight wording.
+Standard library only, fully deterministic. A likably lazy voice with
+a negotiation twist in tight wording.
 """
 
 import os
 from pathlib import Path
 
-LINE = "I've been meaning to get up for an hour, but every time I negotiate, the couch offers better terms."
+LINE = (
+    "I've been meaning to get up for an hour, but every time I "
+    "negotiate, the couch offers better terms."
+)
 MAX_CHARS = 200
 
 
