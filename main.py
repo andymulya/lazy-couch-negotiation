@@ -1,7 +1,7 @@
 """The Couch Offers Better Terms — a lazy one-liner for make.fun.
 
 Standard library only, fully deterministic. A likably lazy voice with
-a negotiation twist in tight wording.
+a negotiation twist in tight, plain wording.
 """
 
 import os
